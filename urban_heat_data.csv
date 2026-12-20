@@ -1,0 +1,9 @@
+Date,Location,Area_Type,Temperature_C,Vegetation_Index
+2024-05-01,Hyderabad Urban,Urban,42.5,0.20
+2024-05-01,Hyderabad Rural,Rural,36.2,0.75
+2024-05-02,Hyderabad Urban,Urban,43.1,0.18
+2024-05-02,Hyderabad Rural,Rural,35.8,0.80
+2024-05-03,Hyderabad Urban,Urban,41.8,0.25
+2024-05-03,Hyderabad Rural,Rural,36.5,0.72
+2024-05-04,Hyderabad Urban,Urban,44.0,0.15
+2024-05-04,Hyderabad Rural,Rural,37.0,0.70
