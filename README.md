@@ -24,6 +24,24 @@ The CSV must contain these columns:
 
 A sample file named `urban_heat_data.csv` is included.
 
+## Run locally
+
+1. Install Python 3.10 or newer.
+2. Open a terminal in this project folder.
+3. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Start the dashboard:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+5. Open the local URL shown in the terminal (usually `http://localhost:8501`).
+   
 
 ## UHII formula
 
