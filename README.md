@@ -24,30 +24,6 @@ The CSV must contain these columns:
 
 A sample file named `urban_heat_data.csv` is included.
 
-## Run locally
-
-1. Install Python 3.10 or newer.
-2. Open a terminal in this project folder.
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Start the dashboard:
-
-   ```bash
-   streamlit run app.py
-   ```
-
-5. Open the local URL shown in the terminal (usually `http://localhost:8501`).
-
-## Deploy using GitHub and Streamlit Community Cloud
-
-1. Create a GitHub repository and upload all four project files: `app.py`, `requirements.txt`, `urban_heat_data.csv`, and `README.md`.
-2. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) using GitHub.
-3. Select **Create app**, choose your repository and branch, and set the main file path to `app.py`.
-4. Deploy. Streamlit will install packages from `requirements.txt` and publish the app.
 
 ## UHII formula
 
@@ -55,4 +31,4 @@ A sample file named `urban_heat_data.csv` is included.
 
 ## Important note
 
-The included sample observations are illustrative values based on the project's report, not live measurements or verified current Hyderabad weather data. Replace them with reliable observations before making real-world environmental claims.
+The included sample observations are illustrative values based on the project's report, not live measurements or verified current Hyderabad weather data.
