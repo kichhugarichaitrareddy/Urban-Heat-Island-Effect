@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Heat Island | Environmental Analytics</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">☀</span><div><b>UHI ANALYTICS</b><small>Environmental dashboard</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <a class="nav active" href="#overview">▦ &nbsp; Overview</a>
+    <a class="nav" href="#analysis">◫ &nbsp; Temperature Analysis</a>
+    <a class="nav" href="#vegetation">♧ &nbsp; Vegetation Analysis</a>
+    <a class="nav" href="#dataset">⇧ &nbsp; Dataset</a>
+    <div class="side-note"><b>About this project</b><p>Explore how urban and rural temperatures differ and how vegetation relates to temperature.</p></div>
+    <div class="side-foot">B.Tech CSE – Cyber Security<br>Project Based Learning</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">ENVIRONMENTAL DATA VISUALIZATION</div><h1>Urban Heat Island Effect</h1><p class="sub">Understand temperature patterns across urban and rural regions.</p></div><div class="status"><span></span> Sample dataset loaded</div></header>
+    <section class="intro"><div><div class="eyebrow light">PROJECT OVERVIEW</div><h2>Seeing the heat behind urbanization.</h2><p>Compare temperatures, explore vegetation patterns and calculate Urban Heat Island Intensity using the selected dataset.</p></div><div class="sun-art">☀</div></section>
+
+    <section id="overview">
+      <div class="section-head"><div><div class="eyebrow">AT A GLANCE</div><h2>Key indicators</h2></div><span class="pill">Dataset summary</span></div>
+      <div class="kpis">
+        <article class="kpi"><div class="kpi-top">Average urban temperature <span>▥</span></div><strong id="urbanKpi">42.85°C</strong><small>Mean of urban observations</small></article>
+        <article class="kpi"><div class="kpi-top">Average rural temperature <span>⌂</span></div><strong id="ruralKpi">36.38°C</strong><small>Mean of rural observations</small></article>
+        <article class="kpi accent"><div class="kpi-top">UHI intensity <span>↗</span></div><strong id="uhiKpi">6.48°C</strong><small>Urban mean − rural mean</small></article>
+        <article class="kpi"><div class="kpi-top">Total observations <span>▤</span></div><strong id="countKpi">8</strong><small>Rows in current dataset</small></article>
+      </div>
+    </section>
+
+    <section id="analysis">
+      <div class="section-head"><div><div class="eyebrow">TEMPERATURE ANALYSIS</div><h2>Urban vs rural comparison</h2></div></div>
+      <div class="chart-grid">
+        <article class="panel wide"><div class="panel-head"><div><h3>Average temperature</h3><p>Mean temperature by area type</p></div><span class="chart-tag">BAR CHART</span></div><div class="chart-wrap"><canvas id="barChart"></canvas></div></article>
+        <article class="panel"><div class="panel-head"><div><h3>Temperature over time</h3><p>Daily observed temperatures</p></div><span class="chart-tag">LINE GRAPH</span></div><div class="chart-wrap"><canvas id="lineChart"></canvas></div></article>
+        <article class="panel"><div class="panel-head"><div><h3>Temperature distribution</h3><p>Observed temperature values</p></div><span class="chart-tag">DISTRIBUTION</span></div><div id="distribution" class="distribution"></div><div class="legend"><span><i class="dot urban"></i> Urban</span><span><i class="dot rural"></i> Rural</span></div></article>
+      </div>
+    </section>
+
+    <section id="vegetation">
+      <div class="section-head"><div><div class="eyebrow">ENVIRONMENTAL RELATIONSHIP</div><h2>Vegetation and temperature</h2></div></div>
+      <div class="chart-grid">
+        <article class="panel"><div class="panel-head"><div><h3>Temperature vs vegetation index</h3><p>Each point represents an observation</p></div><span class="chart-tag">SCATTER PLOT</span></div><div class="chart-wrap"><canvas id="scatterChart"></canvas></div></article>
+        <article class="panel"><div class="panel-head"><div><h3>Temperature heatmap</h3><p>Location-wise readings by date</p></div><span class="chart-tag">HEATMAP</span></div><div id="heatmap" class="heatmap"></div></article>
+      </div>
+      <div class="insight" id="insight">The sample data shows higher average temperatures in urban observations than in rural observations.</div>
+    </section>
+
+    <section id="dataset">
+      <div class="section-head"><div><div class="eyebrow">DATA MANAGEMENT</div><h2>Dataset</h2></div></div>
+      <article class="panel upload-panel"><div><h3>Upload your own CSV file</h3><p>Required columns: Date, Location, Area_Type, Temperature_C, Vegetation_Index</p></div><label class="upload-btn">⇧ &nbsp; Choose CSV file<input type="file" id="csvFile" accept=".csv"></label><span id="uploadStatus">Using the included sample dataset.</span></article>
+      <article class="panel table-panel"><div class="panel-head"><div><h3>Observation records</h3><p id="tableCaption">Showing sample records</p></div><button id="resetBtn" class="reset-btn">Reset sample data</button></div><div class="table-scroll"><table><thead><tr><th>Date</th><th>Location</th><th>Area type</th><th>Temperature</th><th>Vegetation index</th></tr></thead><tbody id="dataRows"></tbody></table></div></article>
+    </section>
+    <footer>URBAN HEAT ISLAND EFFECT <span>•</span> Python-inspired environmental data visualization prototype</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
